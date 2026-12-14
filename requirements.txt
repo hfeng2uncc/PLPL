@@ -1,0 +1,4 @@
+numpy>=1.24
+scipy
+sympy>=1.12
+rdkit
