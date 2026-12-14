@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-**Title** - Persistent local path Laplacian learning of protein-ligand binding energy predictions.
+**Title** - Local path Laplacian learning of protein-ligand binding energy predictions.
 
 **Authors** - Jian Liu and Hongsong Feng
 
