@@ -22,7 +22,7 @@ The diagram shows how persistent local path Laplacian features are used to predi
 
 ![Model Architecture](concept.png)
 
-The [paper](https://arxiv.org/abs/2603.21503) describes the architecture and its components in more detail.
+<!-- The [paper](https://arxiv.org/abs/2603.21503) describes the architecture and its components in more detail. -->
 
 ---
 
